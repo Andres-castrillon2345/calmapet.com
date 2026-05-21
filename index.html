@@ -1,0 +1,173 @@
+
+<<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CalmaPet - Bienestar para Mascotas</title>
+
+    <!-- TIPOGRAFÍA MODERNA -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --azul: #69d0dd;
+            --verde: #dffaf0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: white;
+        }
+
+        header {
+            background: var(--azul);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        nav {
+            background: var(--verde);
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        main {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        section {
+            flex: 3;
+            background: #f7fefe;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        section h2 {
+            font-weight: 600;
+        }
+
+        aside {
+            flex: 1;
+            background: var(--verde);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        aside h3 {
+            font-weight: 600;
+        }
+
+        p {
+            font-weight: 300;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: var(--azul);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .producto {
+            margin-bottom: 25px;
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEAD -->
+    <header>
+        <h1>CalmaPet 🐾</h1>
+        <p>Juguetes anti-estrés y mantas reconfortantes para mascotas</p>
+    </header>
+
+    <!-- NAV -->
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Productos</a>
+        <a href="#">Beneficios</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <section>
+            <h2>Productos Destacados</h2>
+
+            <div class="producto">
+                <h3>Juguetes Anti-Estrés</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" alt="Perro feliz jugando">
+                <p>Ayudan a reducir la ansiedad, estrés y aburrimiento en tu mascota.</p>
+            </div>
+
+            <div class="producto">
+                <h3>Mantas Reconfortantes</h3>
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="Gato descansando">
+                <p>Brindan seguridad, calor y un descanso profundo y tranquilo.</p>
+            </div>
+
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside>
+            <h3>¿Por qué CalmaPet?</h3>
+            <ul>
+                <li>Reduce el estrés</li>
+                <li>Mejora el sueño</li>
+                <li>Material seguro</li>
+                <li>Diseño cómodo</li>
+            </ul>
+
+            <h3>Contacto</h3>
+            <p>📩 calmapet@gmail.com</p>
+            <p>📞 +57 300 123 3448</p>
+        </aside>
+
+    </main>
+
+    <!-- SECCIÓN EXTRA -->
+    <section>
+        <h2>Nuestra misión</h2>
+        <p>
+            En CalmaPet creemos que cada mascota merece vivir en calma, con amor y bienestar emocional.
+            Creamos productos pensados para su tranquilidad y felicidad.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 CalmaPet - Amor y calma para tu mascota 🐾</p>
+    </footer>
+
+</body>
+
+</html>
